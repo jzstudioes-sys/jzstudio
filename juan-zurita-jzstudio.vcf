@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Zurita García;Juan;;;
+FN:Juan Zurita · JZ Studio
+ORG:JZ Studio
+TITLE:Diseño web y Google para negocios
+TEL;TYPE=CELL,VOICE:+34640335761
+EMAIL;TYPE=INTERNET:jzstudio.es@gmail.com
+URL:https://jzstudio.es/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/jzstudio.es/
+ADR;TYPE=WORK:;;;Rivas-Vaciamadrid;Madrid;;España
+NOTE:Webs a medida y ficha de Google para negocios de Rivas y alrededores.
+END:VCARD
